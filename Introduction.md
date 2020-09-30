@@ -1,5 +1,3 @@
-# Introduction
-
 A helium level meter measures and displays the liquid helium level of helium vessels. The model developed at the Helmholtz-Zentrum Berlin offers a wide range of additional functions including the following ones:
 
 1. Utilize customized superconducting helium sensors
