@@ -1,12 +1,12 @@
-[Home](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki)
+**[Home](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki)**
 
-[1. Introduction](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/1.-Introduction)
+**[1. Introduction](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/1.-Introduction)**
 
-[2. Data Transmission](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/2.-Data-Transmission)
+**[2. Data Transmission](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/2.-Data-Transmission)**
 
-[3. Components and Technical Specifications](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-Components-and-Technical-Specifications)
+**[3. Components and Technical Specifications](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-Components-and-Technical-Specifications)**
 
-[4. User Interface and Operation](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation)
+**[4. User Interface and Operation](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation)**
 
 * [Start Process](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#start-process)
 
@@ -34,7 +34,7 @@
 
 * [Calibration of a Superconducting Helium Sensor](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#calibration-of-a-superconducting-helium-sensor)
 
-[5. Appendix](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/5.-Appendix)
+**[5. Appendix](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/5.-Appendix)**
 
 * [Layout Diagram](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/5.-Appendix#layout-diagram)
 
