@@ -11,8 +11,8 @@ The helium level meter is designed to withstand water, temperatures between … 
 |     transmit power output    |                           1 mW                          |
 | Range of wireless connection | up to 30 m (indoor), up to 90 m (outdoor line-of-sight) |
 
-<img src="https://user-images.githubusercontent.com/67809800/94707644-f4d19480-0343-11eb-8179-79d309126acd.jpg" width=590>
-<img src="https://user-images.githubusercontent.com/67809800/94707651-f733ee80-0343-11eb-9766-7fbfd9cc38d4.jpg" width=590 align=right>
+<img src="https://user-images.githubusercontent.com/67809800/94707644-f4d19480-0343-11eb-8179-79d309126acd.jpg" width=575>
+<img src="https://user-images.githubusercontent.com/67809800/94707651-f733ee80-0343-11eb-9766-7fbfd9cc38d4.jpg" width=575 align=right>
 
 `Figure 1: The helium levelmeter developed at HZB – exterior and interior view.`
 
