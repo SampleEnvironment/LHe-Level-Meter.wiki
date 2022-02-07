@@ -2,55 +2,66 @@
 
 **[1. Introduction](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/1.-Introduction)**
 
-**[2. Data Transmission](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/2.-Data-Transmission)**
+**[2. Components and Technical Specifications](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/2.-Components-and-Technical-Specifications)**
 
-**[3. Components and Technical Specifications](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-Components-and-Technical-Specifications)**
+* [Housing](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/2.-Components-and-Technical-Specifications#housing)
 
-* [Attachment and Housing](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-Components-and-Technical-Specifications#attachment-and-housing)
+* [Display and Buttons](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/2.-Components-and-Technical-Specifications#display-and-buttons)
 
-* [Display and Buttons](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-Components-and-Technical-Specifications#display-and-buttons)
+* [Ports](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/2.-Components-and-Technical-Specifications#ports)
 
-* [Ports](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-Components-and-Technical-Specifications#ports)
+* [Power Supply](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/2.-Components-and-Technical-Specifications#power-supply)
 
-* [Power Supply](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-Components-and-Technical-Specifications#power-supply)
+* [Wireless Network](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/2.-Components-and-Technical-Specifications#wireless-network)
 
-* [Wireless Network](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-Components-and-Technical-Specifications#wireless-network)
+**[3. User Interface](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface)**
 
-**[4. User Interface and Operation](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation)**
+* [Start Process](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#start-process)
 
-* [Start Process](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#start-process)
+* [Start Screen](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#start-screen)
 
-* [Start Screen](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#start-screen)
+* [(Re-)Connect Device](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#re-connect-device)
 
-* [Manual Measurement](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#manual-measurement)
+* [Manual Measurement](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#manual-measurement)
 
-* [Filling Mode](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#filling-mode)
+* [Filling Mode](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#filling-mode)
 
-* [Autofill](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#autofill)
+* [Options](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#options)
 
-* [Position](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#position)
+* [Shutting Down](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#shutting-down)
 
-* [(Re-)Connect Device](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#re-connect-device)
+* [Autofill](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#autofill)
 
-* [Options](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#options)
+* [Diagnosis Mode](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#diagnosis-mode)
 
-* [Diagnosis Mode](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#diagnosis-mode)
+* [Calibration Procedure of the Resistance Measurement](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#calibration-procedure-of-the-resistance-measurement)
 
-* [Calibration Procedure of the Resistance Measurement](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#calibration-procedure-of-the-resistance-measurement)
+* [Diagnosis Pulse Menu](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#diagnosis-pulse-menu)
 
-* [Diagram of Voltage and Current](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#diagram-of-voltage-and-current)
+* [Rotate Display](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/3.-User-Interface#rotate-display)
 
-* [Calibration of a Superconducting Helium Probe](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#calibration-of-a-superconducting-helium-probe)
+**[4. Operation](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-Operation)**
 
-* [Rotate Display](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#rotate-display)
+* [Initial Setup of the Level Meter](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-Operation#initial-setup-of-the-level-meter)
 
-* [Hidden Functions](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#hidden-functions)
+* [Update Firmware](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-Operation#update-firmware)
 
-* [Shutting Down](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/4.-User-Interface-and-Operation#shutting-down)
+**[5. Characterize the Helium Probe of a Vessel](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/5.-Characterize-the-Helium-Probe-of-a-Vessel)**
 
-**[5. Appendix](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/5.-Appendix)**
+* [Introduction and Background](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/5.-Characterize-the-Helium-Probe-of-a-Vessel#introduction-and-background)
 
-* [Layout Diagram](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/5.-Appendix#layout-diagram)
+* [Setup the Probe and Find the Best Parameters](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/5.-Characterize-the-Helium-Probe-of-a-Vessel#setup-the-probe-and-find-the-best-parameters)
 
-* [Level Meter – Server Communication API](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/5.-Appendix#level-meter--server-communication-api)
+**[6. Troubleshooting](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/6.-Troubleshooting)**
+
+* [Error Messages](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/6.-Troubleshooting#error-messages)
+
+* [Deep Discharge](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/6.-Troubleshooting#deep-discharge)
+
+
+**[7. Appendix](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/7.-Appendix)**
+
+* [Layout Diagram](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/7.-Appendix#layout-diagram)
+
+* [Level Meter – Server Communication API](https://github.com/SampleEnvironment/LHe-Level-Meter/wiki/7.-Appendix#level-meter--server-communication-api)
 
